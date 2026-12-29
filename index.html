@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forma: convert files on your own computer</title>
+<meta name="description" content="Forma is a desktop app for Windows and Linux that converts pictures, documents, books, spreadsheets, music and video on your own computer. Nothing is uploaded.">
+<meta property="og:title" content="Forma: convert files on your own computer">
+<meta property="og:description" content="771 conversions for Windows and Linux. Nothing is uploaded.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rickotte.github.io/forma/">
+<meta property="og:image" content="https://rickotte.github.io/forma/img/og-card.jpg">
+<link rel="canonical" href="https://rickotte.github.io/forma/">
+<meta name="theme-color" content="#0b1210">
+<meta name="color-scheme" content="dark">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/touch-icon.png">
+<link rel="stylesheet" href="site.css">
+<script>document.documentElement.classList.add("js")</script>
+<script src="config.js" defer></script>
+<script src="formats.js" defer></script>
+<script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+
+<div class="stage">
+  <header class="wrap top">
+    <a class="brand" href="#top" id="top"><img src="img/icon.png" width="34" height="34" alt="">Forma</a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#how">How it works</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#formats">Formats</a>
+      <a href="#questions">Questions</a>
+    </nav>
+    <div class="right">
+      <a class="btn main small" href="#download">Download</a>
+      <button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg class="i" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5.5h14M3 10h14M3 14.5h9"/></svg></button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+  <div class="wrap hero">
+    <div>
+      <h1>Convert files on <em>your own computer</em></h1>
+      <p>Forma is a desktop app for Windows and Linux. It turns pictures, documents, music, video and more into the format you need, and uploads none of them.</p>
+      <div class="go"><a class="btn main" href="#download">Download</a><a class="btn" href="#how">See how it works</a></div>
+    </div>
+    <svg class="lattice" viewBox="0 0 640 448" role="img" aria-label="Examples: HEIC to JPEG, Word to PDF, WAV to MP3, CSV to Excel, EPUB to PDF, MP4 to WebM"><polygon class="ghost" points="440.0,20 558.0,20 582.5,88 464.5,88"/><polygon class="ghost" points="464.5,88 582.5,88 607.0,156 489.0,156"/><polygon class="ghost" points="20.5,88 84.5,88 109.0,156 45.0,156"/><polygon class="ghost" points="489.0,156 607.0,156 631.4,224 513.4,224"/><polygon class="ghost" points="45.0,156 109.0,156 133.4,224 69.4,224"/><polygon class="ghost" points="513.4,224 631.4,224 607.0,292 489.0,292"/><polygon class="ghost" points="69.4,224 133.4,224 109.0,292 45.0,292"/><polygon class="ghost" points="489.0,292 607.0,292 582.5,360 464.5,360"/><polygon class="ghost" points="464.5,360 582.5,360 558.0,428 440.0,428"/>
+      <g><polygon points="60.0,20 250.0,20 274.5,88 84.5,88"/><polygon points="250.0,20 440.0,20 464.5,88 274.5,88"/><text x="159" y="54.0">HEIC</text><text x="365" y="54.0">JPEG</text><path d="M251 54.0h22m-6-6 6 6-6 6"/></g>
+      <g class=on><polygon points="84.5,88 274.5,88 299.0,156 109.0,156"/><polygon points="274.5,88 464.5,88 489.0,156 299.0,156"/><text x="184" y="122.0">Word</text><text x="390" y="122.0">PDF</text><path d="M276 122.0h22m-6-6 6 6-6 6"/></g>
+      <g><polygon points="109.0,156 299.0,156 323.4,224 133.4,224"/><polygon points="299.0,156 489.0,156 513.4,224 323.4,224"/><text x="208" y="190.0">WAV</text><text x="414" y="190.0">MP3</text><path d="M300 190.0h22m-6-6 6 6-6 6"/></g>
+      <g><polygon points="133.4,224 323.4,224 299.0,292 109.0,292"/><polygon points="323.4,224 513.4,224 489.0,292 299.0,292"/><text x="208" y="258.0">CSV</text><text x="414" y="258.0">Excel</text><path d="M300 258.0h22m-6-6 6 6-6 6"/></g>
+      <g><polygon points="109.0,292 299.0,292 274.5,360 84.5,360"/><polygon points="299.0,292 489.0,292 464.5,360 274.5,360"/><text x="184" y="326.0">EPUB</text><text x="390" y="326.0">PDF</text><path d="M276 326.0h22m-6-6 6 6-6 6"/></g>
+      <g><polygon points="84.5,360 274.5,360 250.0,428 60.0,428"/><polygon points="274.5,360 464.5,360 440.0,428 250.0,428"/><text x="159" y="394.0">MP4</text><text x="365" y="394.0">WebM</text><path d="M251 394.0h22m-6-6 6 6-6 6"/></g>
+    </svg>
+  </div>
+
+  <div class="wrap">
+    <ul class="cells kinds" aria-label="Kinds of files">
+      <li><a href="#formats" data-kind="Pictures"><img src="img/pictures.svg" width="170" height="140" alt="">Pictures</a></li>
+      <li><a href="#formats" data-kind="Documents" data-from="Word document"><img src="img/documents.svg" width="170" height="140" alt="">Documents</a></li>
+      <li><a href="#formats" data-kind="Spreadsheets"><img src="img/spreadsheets.svg" width="170" height="140" alt="">Spreadsheets</a></li>
+      <li><a href="#formats" data-kind="Documents" data-from="EPUB e-book"><img src="img/books.svg" width="170" height="140" alt="">E-books</a></li>
+      <li><a href="#formats" data-kind="Audio"><img src="img/audio.svg" width="170" height="140" alt="">Audio</a></li>
+      <li><a href="#formats" data-kind="Video" data-from="MP4 video"><img src="img/video.svg" width="170" height="140" alt="">Video</a></li>
+    </ul>
+  </div>
+
+  <section id="how" class="wrap" aria-labelledby="how-h">
+    <div class="head">
+      <p class="tag"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 5h11M10 2l3 3-3 3M14 11H3M6 8l-3 3 3 3"/></svg>How it works</p>
+      <h2 id="how-h">Four steps, <em>all in one window</em></h2>
+    </div>
+    <div class="tabs" role="tablist" aria-labelledby="how-h">
+      <button type="button" role="tab" id="t1" aria-controls="s1"><span>1</span>Add</button>
+      <button type="button" role="tab" id="t2" aria-controls="s2"><span>2</span>Choose</button>
+      <button type="button" role="tab" id="t3" aria-controls="s3"><span>3</span>Convert</button>
+      <button type="button" role="tab" id="t4" aria-controls="s4"><span>4</span>Check</button>
+    </div>
+    <div class="panel" id="s1" role="tabpanel" aria-labelledby="t1" tabindex="0">
+      <div><h3>Add your files</h3><p>Drop them on the window, add a whole folder, or paste copied files.</p><p>Forma looks inside each file. A PNG that is named .jpg is still treated as a PNG.</p></div>
+      <picture><source media="(max-width: 620px)" srcset="img/app-start-phone.webp" width="1200" height="720"><img src="img/app-start-1000.webp" srcset="img/app-start-1000.webp 1000w, img/app-start-1800.webp 1800w" sizes="(max-width: 1080px) 90vw, 760px" width="1800" height="1121" loading="lazy" alt="The Forma window before any file is added: “Drop files here” and a button to add files."></picture>
+    </div>
+    <div class="panel" id="s2" role="tabpanel" aria-labelledby="t2" tabindex="0">
+      <div><h3>Choose the format</h3><p>Pick it from “Convert to”, then adjust quality, size, pages or codec. Presets fill in sensible values.</p><p>You can set several files together, or join them into one PDF, archive, mailbox or video.</p></div>
+      <picture><source media="(max-width: 620px)" srcset="img/app-choose-phone.webp" width="710" height="1134"><img src="img/app-choose-1000.webp" srcset="img/app-choose-1000.webp 1000w, img/app-choose-1800.webp 1800w" sizes="(max-width: 1080px) 90vw, 760px" width="1800" height="1121" loading="lazy" alt="Eight files in the list, each with its new format. The panel shows a picture that will become a JPEG at 85% quality."></picture>
+    </div>
+    <div class="panel" id="s3" role="tabpanel" aria-labelledby="t3" tabindex="0">
+      <div><h3>Convert</h3><p>Results go next to each original, or to a folder you choose.</p><p>Every conversion runs in a process of its own. A crash there cannot take the app down, and Cancel really stops the work.</p></div>
+      <picture><source media="(max-width: 620px)" srcset="img/app-convert-phone.webp" width="1200" height="642"><img src="img/app-convert-1000.webp" srcset="img/app-convert-1000.webp 1000w, img/app-convert-1800.webp 1800w" sizes="(max-width: 1080px) 90vw, 760px" width="1800" height="1121" loading="lazy" alt="The list while files are being converted, with progress bars and buttons to pause or cancel."></picture>
+    </div>
+    <div class="panel" id="s4" role="tabpanel" aria-labelledby="t4" tabindex="0">
+      <div><h3>Check the result</h3><p>Forma reads each result back before it saves it. Then you can compare it with the original, side by side.</p><p>Here, a 1.7 MB picture became a 130 KB JPEG with the same dimensions.</p></div>
+      <picture><source media="(max-width: 620px)" srcset="img/app-check-phone.webp" width="710" height="1134"><img src="img/app-check-1000.webp" srcset="img/app-check-1000.webp 1000w, img/app-check-1800.webp 1800w" sizes="(max-width: 1080px) 90vw, 760px" width="1800" height="1121" loading="lazy" alt="All eight files are done. The panel compares the original picture with the result: size, dimensions, colour."></picture>
+    </div>
+  </section>
+
+  <section id="privacy" class="light" aria-labelledby="privacy-h">
+    <div class="wrap">
+      <div class="head">
+        <p class="tag"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.2 7V4.8a2.8 2.8 0 0 1 5.6 0V7"/></svg>Privacy</p>
+        <h2 id="privacy-h">Your files <em>stay where they are</em></h2>
+      </div>
+      <ul class="cells three">
+        <li><svg class="i" viewBox="0 0 30 30" aria-hidden="true"><rect x="3" y="5" width="24" height="16" rx="2"/><path d="M10 26h10M15 21v5M11 13l3 3 5.5-6"/></svg>
+          <h3>Nothing is uploaded</h3><p>Every conversion happens on your own computer. Your files are never sent.</p></li>
+        <li><svg class="i" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="10" r="5"/><path d="M5 26c0-5.5 4.5-8 10-8s10 2.500 10 8M4 4l22 22"/></svg>
+          <h3>No account, no tracking</h3><p>There is nothing to sign up for. The app has no analytics and does not check for updates.</p></li>
+        <li><svg class="i" viewBox="0 0 30 30" aria-hidden="true"><path d="M15 4v14M9.500 13l5.500 5.500 5.500-5.500M4 20v4a2 2 0 0 0 2 2h18a2 2 0 0 0 2-2v-4"/></svg>
+          <h3>Online only if you agree</h3><p>Forma uses the internet for one thing: to download its optional PDF maker or science add-on. It asks first.</p></li>
+      </ul>
+      <div class="answer">
+        <p class="tag"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.500 13.500 4v4c0 3.500-2.500 5.500-5.500 6.500C5 13.500 2.500 11.500 2.500 8V4zM5.500 8l2 2 3-3.500"/></svg>Originals</p>
+        <h2>Your originals are never changed, and <em>a result that fails its check is not saved</em></h2>
+        <p>If a name is taken, the new file gets a number. Passwords are used once and forgotten. The history keeps file names, formats, sizes and outcomes, never contents, and you can clear it or switch it off.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="formats" class="wrap" aria-labelledby="formats-h">
+    <div class="head">
+      <p class="tag"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.500"/><path d="m10.500 10.500 3.500 3.500"/></svg>Formats</p>
+      <h2 id="formats-h">771 conversions. <em>Find yours</em></h2>
+      <p>Pick a kind of file and the format you have. The list shows what Forma can turn it into.</p>
+    </div>
+    <noscript><p class="after">This list needs JavaScript. Forma converts pictures, documents, e-books, spreadsheets, PDF, archives, audio, video, subtitles, data files, fonts, email, contacts, calendars and science files.</p></noscript>
+    <div class="finder">
+      <fieldset class="side"><legend>Kind of file</legend><div id="kinds"></div></fieldset>
+      <div class="found">
+        <fieldset><legend>You have</legend><div class="chips" id="from"></div></fieldset>
+        <p class="count" id="count" role="status"></p>
+        <ul class="cells outs" id="outs"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="light" aria-labelledby="know-h">
+    <div class="wrap">
+      <div class="head">
+        <p class="tag"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8.500V3a1 1 0 0 1 1-1h5.500L14 7.500 8.500 13z"/><circle cx="5.500" cy="5.500" r=".8"/></svg>Quality</p>
+        <h2 id="know-h">You see what is lost <em>before you convert</em></h2>
+        <p>Every conversion carries one of five labels. Afterwards, notes tell you what was actually lost in that file.</p>
+      </div>
+      <ul class="cells labels">
+        <li><span class="q q0">Lossless</span><p>Nothing is thrown away.</p></li>
+        <li><span class="q q1">May lose detail</span><p>It depends on the file and the options.</p></li>
+        <li><span class="q q2">Lossy</span><p>Some quality is permanently lost.</p></li>
+        <li><span class="q q3">Flattens content</span><p>Editable content, layers or animation become fixed.</p></li>
+        <li><span class="q q4">Layout may change</span><p>Text and structure are kept. The exact layout is not.</p></li>
+      </ul>
+      <div class="helpers">
+        <div>
+          <h2>Some formats need a free helper</h2>
+          <p>Forma starts without these. If one is missing, only its own conversions are off, and Settings shows how to add it.</p>
+          <p>The programs are installed separately. Forma downloads the two add-ons for you, if you say yes.</p>
+        </div>
+        <table>
+          <caption class="sr">Helper programs and add-ons, and what they are for</caption>
+          <tbody>
+            <tr><th scope="row">FFmpeg <small>version 5 or newer</small></th><td>Audio and video</td></tr>
+            <tr><th scope="row">Pandoc <small>version 3 or newer</small></th><td>Word, OpenDocument, Markdown, HTML, RTF and EPUB</td></tr>
+            <tr><th scope="row">LibreOffice <small>version 7 or newer</small></th><td>Word, Excel and PowerPoint files with their layout</td></tr>
+            <tr><th scope="row">7-Zip <small>version 21 or newer</small></th><td>7Z, RAR and encrypted ZIP</td></tr>
+            <tr><th scope="row">Calibre <small>version 6 or newer</small></th><td>Kindle books (MOBI and AZW3)</td></tr>
+            <tr><th scope="row">PDF maker <small>add-on, 30 to 34 MB</small></th><td>PDFs from text, Markdown, web pages, e-books and emails</td></tr>
+            <tr><th scope="row">Science add-on <small>add-on, 50 to 88 MB</small></th><td>NumPy, MATLAB, HDF5, NetCDF, FITS, Parquet, Feather, ORC, SPSS, Stata and SAS files</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="download" class="wrap" aria-labelledby="download-h">
+    <div class="head">
+      <p class="tag"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8M4.500 7 8 10.500 11.500 7M2.500 13.500h11"/></svg>Download</p>
+      <h2 id="download-h">Get Forma 1.0.0 <em>for your system</em></h2>
+      <p>Free, with no account. The checksums are on the <a href="https://github.com/rickotte/forma/releases/latest">releases page</a>.</p>
+    </div>
+    <div class="pick" role="group" aria-label="Your system"><button type="button" value="windows">Windows</button><button type="button" value="linux">Linux</button></div>
+    <div class="cards" id="windows">
+      <article class="card" data-name="installer"><p class="strip">For most people</p><div>
+        <h3>Windows installer</h3><p class="for">Windows 10 and 11, 64-bit</p>
+        <p class="size">33 MB</p><p class="for">98 MB when installed</p>
+        <p class="get" data-file="setup"><a class="btn" href="https://github.com/rickotte/forma/releases/latest">Open the download page</a></p>
+        <ul><li>Needs no administrator.</li><li>It is not signed, so Windows may show “Windows protected your PC”. Choose More info, then Run anyway.</li></ul>
+      </div></article>
+      <article class="card" data-name="portable version"><p class="strip">Without installing</p><div>
+        <h3>Windows portable</h3><p class="for">Windows 10 and 11, 64-bit</p>
+        <p class="size">44 MB</p><p class="for">94 MB when unpacked</p>
+        <p class="get" data-file="portable"><a class="btn" href="https://github.com/rickotte/forma/releases/latest">Open the download page</a></p>
+        <ul><li>A ZIP file: unpack it and start Forma.</li><li>It is not signed either, so the same warning may appear.</li></ul>
+      </div></article>
+    </div>
+    <div class="cards" id="linux">
+      <article class="card" data-name=".deb package"><p class="strip">Debian and Ubuntu</p><div>
+        <h3>Linux .deb package</h3><p class="for">Debian 12, Ubuntu 22.04 and newer, 64-bit</p>
+        <p class="size">51 MB</p><p class="for">179 MB when installed</p>
+        <p class="get" data-file="deb"><a class="btn" href="https://github.com/rickotte/forma/releases/latest">Open the download page</a></p>
+        <ul><li>Install it with <code>sudo apt install ./forma_1.0.0_amd64.deb</code></li></ul>
+      </div></article>
+      <article class="card" data-name=".tar.xz archive"><p class="strip">Other Linux</p><div>
+        <h3>Linux archive</h3><p class="for">glibc 2.34 or newer, 64-bit</p>
+        <p class="size">50 MB</p><p class="for">179 MB when unpacked</p>
+        <p class="get" data-file="tar"><a class="btn" href="https://github.com/rickotte/forma/releases/latest">Open the download page</a></p>
+        <ul><li>Unpack it and start <code>forma/forma</code></li><li>On an X11 desktop it may need a few small libraries.</li></ul>
+      </div></article>
+    </div>
+    <p class="after">Forma runs on Windows and Linux computers. There is no version for Mac, phones or tablets.</p>
+  </section>
+
+  <section id="questions" class="wrap" aria-labelledby="questions-h">
+    <div class="head">
+      <p class="tag"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 3.500A1.500 1.500 0 0 1 3.500 2h9A1.500 1.500 0 0 1 14 3.500v6a1.500 1.500 0 0 1-1.500 1.500H7l-3.500 3v-3A1.500 1.500 0 0 1 2 9.500z"/></svg>Questions</p>
+      <h2 id="questions-h">Short answers</h2>
+    </div>
+    <div class="qa">
+      <details><summary>Do I need the helper programs?<svg class="i" viewBox="0 0 18 18" aria-hidden="true"><path d="m4 7 5 5 5-5"/></svg></summary><p>Not to start. Pictures and many other conversions are built in. Audio and video need FFmpeg, Word and PowerPoint files need LibreOffice or Pandoc, and Kindle books need Calibre. Settings shows how to install each one.</p></details>
+      <details><summary>Why does Windows warn me about the installer?<svg class="i" viewBox="0 0 18 18" aria-hidden="true"><path d="m4 7 5 5 5-5"/></svg></summary><p>Because Forma is not signed with a paid certificate yet, Windows does not know who made it. If you trust the place you got it from, choose More info, then Run anyway.</p></details>
+      <details><summary>Will the result look exactly like the original?<svg class="i" viewBox="0 0 18 18" aria-hidden="true"><path d="m4 7 5 5 5-5"/></svg></summary><p>Not always. LibreOffice keeps the layout of Office files closely, but only Word itself gives an exact copy, and fonts you do not have are replaced. The label on each conversion tells you what to expect.</p></details>
+      <details><summary>Can it turn a PDF into a Word file?<svg class="i" viewBox="0 0 18 18" aria-hidden="true"><path d="m4 7 5 5 5-5"/></svg></summary><p>No. It can turn a PDF into plain text or pictures. The tool that does this well has a licence that would limit how Forma can be shared.</p></details>
+      <details><summary>Can it read text in scans?<svg class="i" viewBox="0 0 18 18" aria-hidden="true"><path d="m4 7 5 5 5-5"/></svg></summary><p>No. A scanned PDF holds only pictures of text, and reading those needs text recognition (OCR), which is not included.</p></details>
+      <details><summary>What about protected files?<svg class="i" viewBox="0 0 18 18" aria-hidden="true"><path d="m4 7 5 5 5-5"/></svg></summary><p>Forma opens protected PDF and archive files if you type the password. It refuses Office files with a password, and it never removes copy protection from e-books.</p></details>
+      <details><summary>Is it safe to convert files from strangers?<svg class="i" viewBox="0 0 18 18" aria-hidden="true"><path d="m4 7 5 5 5-5"/></svg></summary><p>Forma never runs macros or scripts, and it does not load the remote pictures that senders use for tracking. But a conversion runs with your own rights, so a flaw in a helper program could still do harm. Keep those programs up to date.</p></details>
+      <details><summary>Is there a Mac version?<svg class="i" viewBox="0 0 18 18" aria-hidden="true"><path d="m4 7 5 5 5-5"/></svg></summary><p>No. A Mac version is prepared, but it has never been built or tested, so there is nothing to download.</p></details>
+    </div>
+  </section>
+  </main>
+</div>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/icon.png" width="34" height="34" alt="">Forma</a>
+    <div>
+      <p>Forma uses Qt and img2pdf under the LGPL-3.0, and other open libraries. The full licence texts are in the <code>licences</code> folder of every package.</p>
+      <p>This page sets no cookies, has no trackers and loads nothing from other sites. GitHub hosts the page and the downloads, so it sees your internet address.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
